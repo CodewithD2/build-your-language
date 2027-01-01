@@ -20,7 +20,7 @@ my language> 2 + 3 × 4
 
 | # | الحلقة | أهم النقط | الفيديو |
 |---|---|---|---|
-| 1 | [يعني إيه لغة برمجة؟](01-what-is-a-language/) | لغة البرمجة، Compiler، Interpreter، JIT، Syntax وSemantics | قريباً |
+| 1 | [يعني إيه لغة برمجة؟](01-what-is-a-language/) | لغة البرمجة، Compiler، Interpreter، JIT، Syntax وSemantics | [شوف الحلقة](https://youtu.be/YVI_PtjdNuw) |
 | 2 | إزاي لغتك تقرا الكود؟ (Tokenizer) | Token، Tokenizer، 3 طرق | قريباً |
 | 3 | الشجرة اللي جوه أي كود (AST) | AST، Parse tree، الحساب | قريباً |
 | 4 | ليه 2 + 3 × 4 بـ 14 مش 20؟ (Parser) | Parser، بأداة، بالإيد، Pratt parsing، الأولوية | قريباً |
